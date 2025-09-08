@@ -1,0 +1,18 @@
+{
+  "name": "async-weather-news-dashboard",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "callback": "ts-node src/callbacks/callbackVersion.ts",
+    "promise": "ts-node src/promises/promiseVersion.ts",
+    "async": "ts-node src/asyncAwait/asyncAwaitVersion.ts"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.2",
+    "@types/node": "^20.0.0"
+  }
+}
